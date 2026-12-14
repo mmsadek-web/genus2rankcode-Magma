@@ -36,6 +36,6 @@ The output follows the numbering of the families in the paper. For each Jacobi s
 
 ## Citation
 
-M. Sadek and M. A. Tawfik (2026). *Genus2Rank*, Magma code, [version v1.0.1](https://github.com/mmsadek-web/genus2rankcode-Magma/releases/tag/v1.0.1).
+M. Sadek and M. A. Tawfik (2026). *Genus2Rank* (version v1.0.1) [Magma code]. Zenodo. [https://doi.org/10.5281/zenodo.25212206](https://doi.org/10.5281/zenodo.25212206)
 
-Zenodo groups all releases under [10.5281/zenodo.25076556](https://doi.org/10.5281/zenodo.25076556).
+The [GitHub release](https://github.com/mmsadek-web/genus2rankcode-Magma/releases/tag/v1.0.1) contains the same script and transcript.
