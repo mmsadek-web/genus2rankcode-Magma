@@ -8,7 +8,8 @@ authors:
   - family-names: Tawfik
     given-names: Mohamed Alaa
 version: "v1.0.1"
-date-released: "2026-12-15"
+date-released: "2026-12-14"
+doi: "10.5281/zenodo.25212206"
 license: MIT
 repository-code: "https://github.com/mmsadek-web/genus2rankcode-Magma"
 abstract: "Magma code and a complete run transcript for Non-isotrivial genus two families with infinitely many fibers of unchanged rank."
