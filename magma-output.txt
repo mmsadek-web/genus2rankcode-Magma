@@ -1,0 +1,30 @@
+Magma version: 2 30 1
+Models, root differences and symmetry section passed.
+F_2, equations (7)-(10). Conic and six evaluation formulas passed.
+Lemma 4.3, Remark 5.7 and Proposition 6.3 passed.
+Bounded search and infinity obstruction: 1550 symmetric tuples, all with [oo+ - oo-] of infinite order (1546 via the first quotient).
+F_0, epsilon 1, minor of order 31 with determinant 1.
+  Deleted rows [ 29, 32, 34, 35 ] and columns [ 29, 32, 34, 35 ].
+F_0, epsilon -1, minor of order 31 with determinant 1.
+  Deleted rows [ 29, 32, 34, 35 ] and columns [ 29, 32, 34, 35 ].
+F_0 (r=179, M=5030416718166840). Ranks 76 and 31. Selmer dimension 4, at infinity 4.
+F_1, epsilon 1, minor of order 30 with determinant 1.
+  Deleted rows [ 25, 29, 32, 34, 35 ] and columns [ 25, 29, 32, 34, 35 ].
+F_1, epsilon -1, minor of order 30 with determinant 1.
+  Deleted rows [ 25, 29, 32, 34, 35 ] and columns [ 25, 29, 32, 34, 35 ].
+F_1 (r=53, M=110012448425880). Ranks 75 and 30. Selmer dimension 5, at infinity 4.
+F_2, epsilon 1, minor of order 29 with determinant 1.
+  Deleted rows [ 29, 30, 32, 33, 34, 35 ] and columns [ 29, 30, 32, 33, 34, 35 ].
+F_2, epsilon -1, minor of order 29 with determinant 1.
+  Deleted rows [ 29, 30, 32, 33, 34, 35 ] and columns [ 29, 30, 32, 33, 34, 35 ].
+F_2 (r=73, M=110012448425880). Ranks 74 and 29. Selmer dimension 6, at infinity 4.
+F_0, both signs. Minimum 4, density 1/32 (1 of 32 characters).
+F_0, trivial character. Dimensions 19 and 15.
+F_1, both signs. Minimum 5, density 1/8 (4 of 32 characters).
+F_2, both signs. Minimum 6, density 1/16 (2 of 32 characters).
+Orders at 11 and 17. F_0 (80,368), F_1 and F_2 (144,384).
+Orders at 29. F_1 at 2 gives 1120, F_2 at 10 gives 640.
+Remark 7.4 and Section 7.3. Infinity models and data at 23 passed.
+Corollary 8.8. Three bisections and parametrizations passed.
+Corollary 8.11. Seven independent classes and four collisions at 94/13 passed.
+ALL MAGMA CHECKS PASSED.
