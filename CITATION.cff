@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this version of Genus2Rank when using the computations."
+title: "Genus2Rank"
+type: software
+authors:
+  - family-names: Sadek
+    given-names: Mohammad
+  - family-names: Tawfik
+    given-names: Mohamed Alaa
+version: "v1.0.1"
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/mmsadek-web/genus2rankcode-Magma"
+abstract: "Magma code and a complete run transcript for Non-isotrivial genus two families with infinitely many fibers of unchanged rank."
